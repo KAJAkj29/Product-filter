@@ -1,0 +1,184 @@
+[
+    {
+      "id": 1,
+      "title": " Backpack",
+      "price": 109.95,
+      "description": "Backpack with padded sleeve for laptops up to 15 inches.",
+      "category": "men's clothing",
+      "image": "61A03D38-A24E-4E23-B8F6-F7255278A0A2_1_201_a.jpeg",
+      "rating": { "rate": 3.9, "count": 120 }
+      
+    },
+    {
+      "id": 2,
+      "title": "Premium Slim Fit T-Shirt",
+      "price": 22.3,
+      "description": "Slim fit shirt with raglan sleeves and breathable fabric.",
+      "category": "men's clothing",
+      "image": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?q=80&w=1072&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "rating": { "rate": 4.1, "count": 259 }
+    },
+    {
+      "id": 3,
+      "title": "Mens Cotton Jacket",
+      "price": 55.99,
+      "description": "premium cotton T-shiet for men ,by swello printed",
+      "category": "men's clothing",
+      "image": "swello-VvOuej-fcmU-unsplash (1).jpg",
+      "rating": { "rate": 4.7, "count": 500 }
+    },
+    {
+      "id": 4,
+      "title": "Casual Slim Fit",
+      "price": 15.99,
+      "description": "Comfortable slim-fit casual wear for mens .",
+      "category": "men's clothing",
+      "image": "maude-frederique-lavoie-EDSTj4kCUcw-unsplash.jpg",
+      "rating": { "rate": 2.1, "count": 430 }
+    },
+    {
+      "id": 5,
+      "title": "John Hardy Dragon Bracelet",
+      "price": 695,
+      "description": "Gold & silver dragon bracelet from the Legends Collection .",
+      "category": "jewelery",
+      "image": "https://images.unsplash.com/photo-1655707063475-1381a4c0a63a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "rating": { "rate": 4.6, "count": 400 }
+    },
+    {
+      "id": 6,
+      "title": "Solid Gold Micropave Ring",
+      "price": 168,
+      "description": "Petite ring with micropave design rare collection.",
+      "category": "jewelery",
+      "image": "https://images.unsplash.com/photo-1622398925373-3f91b1e275f5?q=80&w=1174&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "rating": { "rate": 3.9, "count": 70 }
+    },
+    {
+      "id": 7,
+      "title": "White Gold Princess Ring",
+      "price": 9.99,
+      "description": "Engagement solitaire diamond promise ring.",
+      "category": "jewelery",
+      "image": "https://images.unsplash.com/photo-1697860122650-23d748af804c?q=80&w=1414&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "rating": { "rate": 3, "count": 400 }
+    },
+    {
+      "id": 8,
+      "title": "Rose Gold Tunnel Earrings",
+      "price": 10.99,
+      "description": "Rose gold plated stainless steel earrings with buttons dop.",
+      "category": "jewelery",
+      "image": "johny-silver-LBvg2FW_VII-unsplash.jpg",
+      "rating": { "rate": 1.9, "count": 100 }
+    },
+    {
+      "id": 9,
+      "title": "WD 2TB External Hard Drive",
+      "price": 64,
+      "description": "Portable external hard drive with USB 3.0 support.",
+      "category": "electronics",
+      "image": "gomi-CY4mVpRvPxc-unsplash.jpg",
+      "rating": { "rate": 3.3, "count": 203 }
+    },
+    {
+      "id": 10,
+      "title": "SanDisk SSD 1TB",
+      "price": 109,
+      "description": "Internal SSD with high read/write speeds and SATA III interface.",
+      "category": "electronics",
+      "image": "pexels-ruben-boekeloo-521336009-18641665.jpg",
+      "rating": { "rate": 2.9, "count": 470 }
+    },
+    {
+      "id": 11,
+      "title": "playstation games ",
+      "price": 109,
+      "description": "High-performance SSD with 3D NAND and SLC cache.",
+      "category": "electronics",
+      "image": "rohan-FZ54rKAMKMw-unsplash.jpg",
+      "rating": { "rate": 4.8, "count": 319 }
+    },
+    {
+      "id": 12,
+      "title": "APPLE MacBook Air",
+      "price": 114,
+      "description": "13.36 inch m4 processor , silver ,512gb & 8gb",
+      "category": "electronics",
+      "image": "fabio-alves-eOU0PhQwBKA-unsplash.jpg",
+      "rating": { "rate": 4.8, "count": 400 }
+    },
+    {
+      "id": 13,
+      "title": "Acer 21.5\" Full HD Monitor",
+      "price": 599,
+      "description": "Full HD IPS monitor with ultra-thin frame and 75Hz refresh rate.",
+      "category": "electronics",
+      "image": "alexandre-juca-dSFV8clfe98-unsplash.jpg",
+      "rating": { "rate": 2.9, "count": 250 }
+    },
+    {
+      "id": 14,
+      "title": "Samsung Curved Gaming Monitor",
+      "price": 999.99,
+      "description": "Super ultrawide QLED monitor with 144Hz refresh rate.",
+      "category": "electronics",
+      "image": "pexels-mintworkspace-28228015.jpg",
+      "rating": { "rate": 2.2, "count": 140 }
+    },
+    {
+      "id": 15,
+      "title": "Women Snowboard Jacket",
+      "price": 56.99,
+      "description": "3-in-1 winter jacket with removable liner and adjustable hood.",
+      "category": "women's clothing",
+      "image": "dane-moukao-5vrque5NVHI-unsplash.jpg",
+      "rating": { "rate": 2.6, "count": 235 }
+    },
+    {
+      "id": 16,
+      "title": "Women's Faux Leather Jacket",
+      "price": 29.95,
+      "description": "Hooded faux leather moto biker jacket with woolen .",
+      "category": "women's clothing",
+      "image": "hassan-ouajbir-ir9mB-4E1VI-unsplash.jpg",
+      "rating": { "rate": 2.9, "count": 340 }
+    },
+    {
+      "id": 17,
+      "title": "Rain Jacket",
+      "price": 39.99,
+      "description": "Waterproof windbreaker with adjustable waist and hood.",
+      "category": "women's clothing",
+      "image": "pexels-yaroslav-shuraev-8499240.jpg",
+      "rating": { "rate": 3.8, "count": 679 }
+    },
+    {
+      "id": 18,
+      "title": "Women's Boat Neck T-Shirt",
+      "price": 9.85,
+      "description": "Lightweight short sleeve boat neck top with stretch .",
+      "category": "women's clothing",
+      "image": "america-s-outdoor-adventure-park-ZgjK7aUHVhA-unsplash.jpg",
+      "rating": { "rate": 4.7, "count": 130 }
+    },
+    {
+      "id": 19,
+      "title": "Women's Moisture Wicking Tee",
+      "price": 7.95,
+      "description": "Lightweight, breathable short sleeve T-shirt for women.",
+      "category": "women's clothing",
+      "image": "kawah-kaos-dakwah-esbGLitu5a8-unsplash.jpg",
+      "rating": { "rate": 4.5, "count": 146 }
+    },
+    {
+      "id": 20,
+      "title": "Women's Cotton V-Neck Tee",
+      "price": 12.99,
+      "description": "Casual short sleeve V-neck T-shirt with soft stretch fabric.",
+      "category": "women's clothing",
+      "image": "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+      "rating": { "rate": 3.6, "count": 145 }
+    }
+  ]
+  

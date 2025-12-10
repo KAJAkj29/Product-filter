@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+
+
+
+@theme {
+  --color-mint-500: #D9CFC7;
+}
+
+
